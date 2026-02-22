@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Александр Шелевой — Портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-dark">
+  <main class="glass-container">
+    <header class="site-header reveal">
+      <div class="brand">AS • Portfolio</div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">
+        <span class="theme-toggle__icon" id="themeIcon">🌙</span>
+      </button>
+    </header>
+
+    <section class="hero reveal" id="hero">
+      <span class="hero-kicker">Developer</span>
+      <h1>Александр Шелевой</h1>
+      <h2>Мои работы</h2>
+      <p>Портфолио и контакты</p>
+    </section>
+
+    <section class="section reveal" id="about">
+      <h3>Навыки</h3>
+      <ul class="about-list skills-list">
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>SQL</li>
+      </ul>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <h3>Проекты</h3>
+      <div class="projects-grid projects-grid--single">
+        <article class="project-card reveal">
+          <h4>Telegram Bot — @TASKSPOOKY_bot</h4>
+          <p>Телеграм-бот для управления задачами и напоминаний.</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>aiogram</span>
+            <span>SQLite</span>
+          </div>
+          <a class="btn" href="https://t.me/TASKSPOOKY_bot" target="_blank" rel="noopener noreferrer" aria-label="Открыть проект TASKSPOOKY bot">Открыть</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="contact">
+      <h3>Связь со мной</h3>
+      <div class="contact-links">
+        <a class="btn" href="https://t.me/Spooky9999" target="_blank" rel="noopener noreferrer">@Spooky9999</a>
+        <a class="btn" href="mailto:sashashelewou@gmail.com">sashashelewou@gmail.com</a>
+      </div>
+    </section>
+
+    <footer class="site-footer reveal">© Александр Шелевой</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
